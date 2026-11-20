@@ -1,0 +1,16 @@
+[project]
+name = "calendrier-agent-exercices"
+version = "0.1.0"
+description = "Exercices pratiques du Calendrier de l’Agent"
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=3.57",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
